@@ -13,7 +13,19 @@ Prototipe backend TypeScript dan antarmuka web untuk memeriksa data pool serta m
 ### Ekstensi browser dan otomasi interaktif
 Prototipe ekstensi Chrome yang menyisipkan kontrol ke halaman web dan menampilkan status proses. Fungsionalitas pada versi situs saat ini belum diuji kembali.
 
-Kode untuk tiga proyek di atas belum disertakan di repositori ini. Deskripsi dirangkum dari dokumen portofolio; sumber dan contoh dapat ditambahkan setelah tersedia dan ditinjau.
+### Solana liquidity scanner
+Prototipe TypeScript untuk memodelkan pool sebagai graf, menemukan rute, menghitung quote dan mengevaluasi biaya serta risiko dari snapshot data. Kode mencakup replay offline, pengujian, dan simulasi transaksi tanpa tanda tangan. Dokumentasi proyek menyatakan tahap pemantauan lanjutan belum siap untuk eksekusi langsung.
+
+### Cross-chain monitoring & simulation
+Scanner dan dashboard lokal untuk membandingkan rute lintas jaringan, memperhitungkan biaya, menyimpan snapshot, serta meninjau hasil melalui paper replay. Dokumentasi menyebut eksekusi otomatis dinonaktifkan. Kode mencakup RPC, pembatasan permintaan, simulasi dan antarmuka pemantauan.
+
+### Keahlian yang ditunjukkan
+- **Pengembangan:** Python, TypeScript, JavaScript, Node.js, React dan antarmuka web.
+- **Integrasi dan otomasi:** API dan JSON-RPC, workflow browser, pemrosesan media, TTS dan transkripsi.
+- **Sistem data:** pemodelan graf, snapshot, replay, dashboard dan pemantauan.
+- **Kualitas perangkat lunak:** dokumentasi, pengujian lokal, validasi input dan pemisahan simulasi dari eksekusi.
+
+Ringkasan ini disusun dari dokumentasi dan struktur kode yang ditemukan secara lokal. Proyek dikembangkan dengan bantuan AI; detail kontribusi dan kesiapan produksi perlu dinilai per proyek. Kode sumber belum diunggah ke repositori ini, dan pengujian yang disebut dalam dokumentasi belum dijalankan ulang untuk pembaruan ini.
 
 ## Proyek data di GitHub
 
