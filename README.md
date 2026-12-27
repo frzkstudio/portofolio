@@ -14,13 +14,17 @@ Saya mengerjakan otomasi media, pengembangan aplikasi, dan analisis data dengan 
 
 Saya mengadaptasi modul dari proyek yang saya kembangkan dengan bantuan AI. Kelima demo menggunakan data contoh dan bisa dijalankan tanpa akun layanan. Setiap repositori memuat kode dan panduan penggunaan.
 
-## Proyek data di GitHub
+## Analisis data dan machine learning
 
-- [Forecasting harga saham](https://github.com/frzkstudio/ML_Forecasting_Predict_Stock_Prices)
-- [Analisis sentimen NLP](https://github.com/frzkstudio/ML_NLP_Sentiment_Analysis)
-- [Credit risk scoring](https://github.com/frzkstudio/ML_Credit_Risk_Scoring)
-- [Sales analysis dashboard](https://github.com/frzkstudio/Sales_Analysis_Dashboard)
-- [Prediksi paket liburan](https://github.com/frzkstudio/holiday_package_prediction)
+| Proyek | Pertanyaan yang dibahas | Metode |
+|---|---|---|
+| [Harga rumah Jakarta Selatan](https://github.com/frzkstudio/jakarta-house-price-prediction) | Bagaimana luas bangunan, tanah, dan jumlah ruangan membantu memperkirakan harga rumah? | Regresi KNN, validasi silang |
+| [Penjualan e-commerce](https://github.com/frzkstudio/Analyze_eCommerce_Performance_Using_SQL) | Bagaimana menghitung pembeli berulang jika satu pesanan memuat beberapa produk? | SQLite, agregasi per pesanan |
+| [Dashboard penjualan Kimia Farma](https://github.com/frzkstudio/Sales_Analysis_Dashboard) | Bagaimana menggabungkan transaksi, pelanggan, dan produk tanpa menggandakan penjualan? | PostgreSQL, Looker Studio |
+| [Risiko kredit](https://github.com/frzkstudio/ML_Credit_Risk_Scoring) | Seberapa banyak pinjaman berisiko yang dapat dikenali model? | Klasifikasi, recall, ROC |
+| [Sentimen tentang Piala Dunia](https://github.com/frzkstudio/ML_NLP_Sentiment_Analysis) | Bagaimana model yang dilatih pada komentar Instagram mengelompokkan tweet berbahasa Indonesia? | TF-IDF, Naive Bayes |
+| [Prediksi pembelian paket liburan](https://github.com/frzkstudio/holiday_package_prediction) | Data pelanggan apa yang bisa dipakai sebelum penawaran dimulai? | SMOTE, XGBoost |
+| [Harga saham BBRI](https://github.com/frzkstudio/ML_Forecasting_Predict_Stock_Prices) | Bagaimana harga rata-rata bulan lalu dipakai untuk memperkirakan harga bulan berikutnya? | Deret waktu, regresi linear |
 
 ## Arsitektur dan BIM
 
