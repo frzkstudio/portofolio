@@ -1,6 +1,6 @@
 # Farhan Rizki Ridlabillah
 
-Saya mengerjakan otomasi media, pengembangan aplikasi, dan analisis data dengan latar belakang arsitektur. Di sini saya membagikan contoh kode yang bisa dijalankan di komputer sendiri.
+Saya mengerjakan otomasi media, pengembangan aplikasi, dan analisis data dengan latar belakang arsitektur. Di sini saya membagikan contoh kode yang bisa dijalankan di komputer sendiri dan [galeri gambar arsitektur](https://github.com/frzkstudio/architecture-bim-portfolio).
 
 ## Lima demo teknologi
 
@@ -28,7 +28,11 @@ Saya mengadaptasi modul dari proyek yang saya kembangkan dengan bantuan AI. Keli
 
 ## Arsitektur dan BIM
 
-Pengalaman mencakup penyusunan gambar kerja, pemodelan 3D, dan dokumentasi desain menggunakan SketchUp, LayOut, dan Revit. Karya terpilih mencakup dokumentasi hunian dan kontribusi pada proyek lanskap serta kawasan selama pengalaman profesional dan magang.
+Saya menyusun gambar kerja dari model 3D. Tiga lembar Revit menampilkan gedung kelas, auditorium, dan asrama. Untuk rumah dua lantai di lahan sempit, saya menggunakan SketchUp dan LayOut untuk memperlihatkan hubungan antara denah, potongan tangga, dan atap.
+
+[**Lihat empat lembar gambar**](https://github.com/frzkstudio/architecture-bim-portfolio) · [Buka PDF portofolio](https://github.com/frzkstudio/architecture-bim-portfolio/blob/main/Farhan-Rizki-Architecture-BIM.pdf)
+
+[![Sampul portofolio arsitektur dan BIM dengan tampilan tiga dimensi auditorium](https://raw.githubusercontent.com/frzkstudio/architecture-bim-portfolio/main/cover.png)](https://github.com/frzkstudio/architecture-bim-portfolio)
 
 ## Kontak
 
