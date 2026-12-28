@@ -11,7 +11,7 @@ Saya mengerjakan otomasi media, pengembangan aplikasi, administrasi VPS Linux, d
 | [Arc LP Preview](https://github.com/frzkstudio/arc-lp-preview) | Bandingkan jumlah dua aset saat harga berada di bawah, di dalam, dan di atas rentang. | TypeScript, BigInt |
 | [Graf likuiditas Solana](https://github.com/frzkstudio/solana-liquidity-graph) | Ubah batas langkah dan lihat bagaimana jumlah rute yang kembali ke titik awal berubah. | TypeScript, DFS |
 | [Pemantauan JSON-RPC](https://github.com/frzkstudio/cross-chain-rpc-monitor) | Simulasikan respons HTTP 429 dan amati cara klien menggabungkan permintaan ganda serta memakai cache. | Node.js, TypeScript |
-| [Panel alur kerja](https://github.com/frzkstudio/browser-workflow-panel) | Jalankan, jeda, dan lanjutkan simulasi empat tahap produksi di panel yang bisa digeser. | JavaScript, HTML, Chrome Manifest V3 |
+| [Playwright Checkout Lab](https://github.com/frzkstudio/playwright-checkout-lab) | Jalankan lima skenario uji reservasi tiket lokal, termasuk promo kedaluwarsa dan dua sesi yang mencoba membeli tiket terakhir. | Playwright, Node.js |
 
 Saya mengadaptasi modul dari proyek yang saya kembangkan dengan bantuan AI. Keenam demo menggunakan data contoh dan bisa dijalankan tanpa akun layanan. Setiap repositori memuat kode dan panduan penggunaan.
 
