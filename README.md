@@ -2,6 +2,17 @@
 
 Saya mengerjakan otomasi media, pengembangan aplikasi, administrasi VPS Linux, dan analisis data dengan latar belakang arsitektur. Di sini saya membagikan contoh kode yang bisa dijalankan di komputer sendiri dan [galeri gambar arsitektur](https://github.com/frzkstudio/architecture-bim-portfolio).
 
+## Portofolio IT & Data Science
+
+[**Buka PDF portofolio**](Farhan-Rizki-Portofolio-IT-Ringkas.pdf). Delapan proyek dalam bahasa Indonesia, dengan contoh penggunaan, tangkapan layar demo, dan hasil uji atau analisis.
+
+| IT & Otomasi · Halaman | Data Science · Halaman |
+| --- | --- |
+| Otomasi video dan subtitle · 02 | Credit Risk Scoring · 06 |
+| Bot Arbit dan pemantauan harga · 03 | NLP sentimen Piala Dunia · 07 |
+| Operasi VPS Ubuntu · 04 | Prediksi pembelian paket liburan · 08 |
+| Ekstensi Browser & Otomasi Interaktif · 05 | Eksperimen prakiraan harga BBRI · 09 |
+
 ## Enam demo teknologi
 
 | Proyek | Yang bisa dicoba | Teknologi |
