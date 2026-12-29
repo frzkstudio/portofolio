@@ -29,11 +29,11 @@ Saya mengadaptasi modul dari proyek yang saya kembangkan dengan bantuan AI. Keen
 
 ## Arsitektur dan BIM
 
-Saya menyusun gambar kerja dari model 3D. Tiga lembar Revit menampilkan gedung kelas, auditorium, dan asrama. Untuk rumah dua lantai di lahan sempit, saya menggunakan SketchUp dan LayOut untuk memperlihatkan hubungan antara denah, potongan tangga, dan atap.
+Tiga lembar dokumentasi Revit menampilkan gedung kelas, auditorium, dan asrama. Untuk rumah dua lantai, saya menyusun DED di LayOut yang memuat denah lantai 1, lantai 2, dan atap beserta dimensi, grid, dan notasi elevasi.
 
 [**Lihat empat lembar gambar**](https://github.com/frzkstudio/architecture-bim-portfolio) · [Buka PDF portofolio](https://github.com/frzkstudio/architecture-bim-portfolio/blob/main/Farhan-Rizki-Architecture-BIM.pdf)
 
-[![Sampul portofolio arsitektur dan BIM dengan tampilan tiga dimensi auditorium](https://raw.githubusercontent.com/frzkstudio/architecture-bim-portfolio/main/cover.png)](https://github.com/frzkstudio/architecture-bim-portfolio)
+[![Sampul portofolio arsitektur dan BIM dengan gambar DED rumah dan auditorium Revit](https://raw.githubusercontent.com/frzkstudio/architecture-bim-portfolio/main/cover.png)](https://github.com/frzkstudio/architecture-bim-portfolio)
 
 ## Kontak
 
