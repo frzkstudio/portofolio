@@ -1,0 +1,172 @@
+{
+  "id": "PeopleFlowDemo01",
+  "name": "PeopleFlow | HR request triage + RAG",
+  "active": false,
+  "nodes": [
+    {
+      "id": "c5a54f1d-8781-44d3-9576-7a524868485f",
+      "name": "Employee request",
+      "type": "n8n-nodes-base.webhook",
+      "typeVersion": 2,
+      "position": [
+        0,
+        220
+      ],
+      "parameters": {
+        "httpMethod": "POST",
+        "path": "peopleflow",
+        "responseMode": "lastNode",
+        "responseData": "firstEntryJson",
+        "options": {}
+      },
+      "webhookId": "7079ea8b-acc5-44c1-acb9-f48faae8cf16"
+    },
+    {
+      "id": "4afbdfa4-8228-4784-aa3e-6066d43a6573",
+      "name": "FastAPI RAG check",
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.2,
+      "position": [
+        260,
+        220
+      ],
+      "parameters": {
+        "method": "POST",
+        "url": "http://127.0.0.1:8000/triage",
+        "sendBody": true,
+        "contentType": "json",
+        "specifyBody": "json",
+        "jsonBody": "={{ JSON.stringify($json.body) }}",
+        "options": {
+          "timeout": 95000
+        }
+      }
+    },
+    {
+      "id": "3452bef9-b439-4df8-9c7f-35164ac06e4d",
+      "name": "Draft available?",
+      "type": "n8n-nodes-base.if",
+      "typeVersion": 2.2,
+      "position": [
+        520,
+        220
+      ],
+      "parameters": {
+        "conditions": {
+          "options": {
+            "caseSensitive": true,
+            "leftValue": "",
+            "typeValidation": "strict",
+            "version": 2
+          },
+          "conditions": [
+            {
+              "id": "f7dc1cc4-c1a5-4dd5-91ea-1af705a78ad0",
+              "leftValue": "={{ $json.queue }}",
+              "rightValue": "draft",
+              "operator": {
+                "type": "string",
+                "operation": "equals"
+              }
+            }
+          ],
+          "combinator": "and"
+        },
+        "options": {}
+      }
+    },
+    {
+      "id": "91a372fe-b01f-4d90-86b8-63f33c72fc76",
+      "name": "Queue draft for approval",
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.2,
+      "position": [
+        790,
+        100
+      ],
+      "parameters": {
+        "method": "POST",
+        "url": "http://127.0.0.1:8000/queue/draft",
+        "sendBody": true,
+        "contentType": "json",
+        "specifyBody": "json",
+        "jsonBody": "={{ JSON.stringify({ request_id: $json.request_id }) }}",
+        "options": {
+          "timeout": 95000
+        }
+      }
+    },
+    {
+      "id": "10965b07-e4ec-415f-baa0-ff3b6409d775",
+      "name": "Escalate to HR",
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.2,
+      "position": [
+        790,
+        350
+      ],
+      "parameters": {
+        "method": "POST",
+        "url": "http://127.0.0.1:8000/queue/review",
+        "sendBody": true,
+        "contentType": "json",
+        "specifyBody": "json",
+        "jsonBody": "={{ JSON.stringify({ request_id: $json.request_id }) }}",
+        "options": {
+          "timeout": 95000
+        }
+      }
+    }
+  ],
+  "connections": {
+    "Employee request": {
+      "main": [
+        [
+          {
+            "node": "FastAPI RAG check",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "FastAPI RAG check": {
+      "main": [
+        [
+          {
+            "node": "Draft available?",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Draft available?": {
+      "main": [
+        [
+          {
+            "node": "Queue draft for approval",
+            "type": "main",
+            "index": 0
+          }
+        ],
+        [
+          {
+            "node": "Escalate to HR",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    }
+  },
+  "settings": {
+    "executionOrder": "v1",
+    "saveDataSuccessExecution": "none",
+    "saveDataErrorExecution": "none",
+    "saveManualExecutions": false
+  },
+  "versionId": "a5d875e4-d571-43dc-a1b2-7e9fe3a98677",
+  "pinData": {},
+  "tags": []
+}

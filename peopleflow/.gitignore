@@ -1,0 +1,11 @@
+.env*
+!.env.example
+.venv/
+.demo/
+*.gguf
+*.db*
+*.sqlite*
+*.log
+node_modules/
+__pycache__/
+*.pyc

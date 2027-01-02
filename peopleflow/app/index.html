@@ -1,0 +1,176 @@
+<!doctype html>
+<html lang="id">
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>PeopleFlow · Meja layanan HR</title>
+<style>
+*{box-sizing:border-box}body{margin:0;color:#182f32;background:#f3f5f1;font:15px/1.55 "Segoe UI",Arial,sans-serif}
+main,nav,footer{width:min(1110px,92%);margin:auto}header{background:#112e30;color:white}
+nav,.row,footer{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}
+nav{padding:18px 0}b.logo{display:flex;align-items:center;gap:10px;font-size:22px;letter-spacing:-.8px}
+small,.eyebrow,.tag,.meta{font:600 11px/1.5 ui-monospace,Consolas,monospace;letter-spacing:1.4px;text-transform:uppercase}
+nav small{color:#bce3d1}.eyebrow{color:#22745f}.tag{display:inline-block;padding:6px 11px;color:#175d47;background:#dff5e7;border-radius:6px;letter-spacing:.6px}
+h1,h2,h3,p{margin:0}h1{font-size:clamp(31px,4vw,46px);letter-spacing:-1.7px;line-height:1.18;margin:9px 0 10px}h2{font-size:20px;letter-spacing:-.5px}
+.intro{padding:34px 0 26px}p,.muted{color:#53696a}.grid{display:grid;grid-template-columns:1fr 1.1fr;gap:18px}
+section{background:white;border-radius:16px;border:1px solid #d9e1da;padding:24px;min-width:0;box-shadow:0 4px 10px #103b2c03}
+.options{display:flex;flex-wrap:wrap;gap:7px;margin:18px 0}
+button,textarea{font:inherit;color:inherit}button{cursor:pointer;background:white;border:1px solid #ccd9d4;border-radius:8px;padding:8px 13px;font-weight:600;font-size:13px}
+button:hover{background:#ecf6f0}button[aria-pressed=true]{color:#145c4d;background:#e1f5ea;border-color:#288167}
+button:focus-visible,textarea:focus-visible{outline:3px solid #59b895;outline-offset:2px}
+button:disabled{cursor:wait;opacity:.65}.primary{display:block;width:100%;padding:13px 17px;background:#14624f;color:white;border:none;margin-top:14px;font-size:15px}
+.primary:hover{background:#0b493a}label,.meta{display:block;color:#53696a;margin-bottom:7px;font-size:12px}
+textarea{padding:14px;display:block;width:100%;border:1px solid #cbd9d3;border-radius:9px;resize:vertical;background:#fafbf9;min-height:88px;line-height:1.5}
+#status{font-size:13px;margin-top:12px}#status:empty{display:none}.panel{display:flex;flex-direction:column}
+#answer{margin:18px 0;padding:16px 18px;border-radius:10px;background:#edf7f1;color:#173f36;overflow-wrap:anywhere}
+#answer.review,.tag.review{background:#fff3dd;color:#784608}
+#answer p{color:inherit;margin-top:5px}
+.path{display:flex;gap:14px;align-items:baseline;padding:9px 0;border-bottom:1px solid #edf0ec;font-size:14px}
+.path b{flex:0 0 104px;font-weight:500;color:#57706c}.path span{overflow-wrap:anywhere}
+#mark{margin:14px 0 0;align-self:flex-start}
+#log{margin-top:18px;padding-bottom:12px}.entry{display:grid;grid-template-columns:140px 1fr 155px 94px;align-items:center;gap:15px;width:100%;text-align:left;border:none;border-top:1px solid #e6ebe6;font-size:14px;border-radius:0;padding:12px 0;font-weight:400}
+.entry .tag{justify-self:start}.entry span{overflow-wrap:anywhere}.entry time,code{font:12px/1.5 Consolas,monospace;color:#53716a}
+#rows{margin-top:15px;max-height:307px;overflow:auto}footer{padding:20px 0 32px;color:#526963;font-size:12px}
+[hidden]{display:none!important}@media(max-width:800px){.grid{grid-template-columns:1fr}.entry{grid-template-columns:1fr auto;gap:6px}.entry span:nth-child(2){grid-column:1/-1;grid-row:1}section{padding:18px}.entry time{display:none}.intro{padding:24px 0 18px}.path b{flex-basis:86px}nav small{font-size:10px}.options{gap:5px}button{padding:7px 10px}}
+#preview{margin-top:18px;border:1px solid #cae0e7;background:#edf6f8}#preview h2{color:#164457}
+.chat{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:15px}
+.chat p{background:white;border-radius:10px;padding:12px 15px;font-size:14px;color:#254551}
+.chat b{display:block;color:#156382;font-size:12px;margin-bottom:5px}
+#showreply{margin-top:12px;background:#164c60;color:white}
+#hits{font-family:Consolas,monospace;font-size:13px}
+details{margin-top:12px;font-size:14px}summary{cursor:pointer;color:#12614f}
+#passage{padding:10px 0}#approve{margin-top:12px}
+@media(max-width:700px){.chat{grid-template-columns:1fr}.entry{grid-template-columns:1fr 1fr}}
+</style>
+<header><nav><b class="logo"><svg width="32" height="32" viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="9" fill="#bef2bc"/><path d="M8 24V9h11a5 5 0 0 1 0 10h-5v5M8 14h11" fill="none" stroke="#153e34" stroke-width="3" stroke-linejoin="round"/></svg>PeopleFlow</b><small id="mode">HR operations · Demo lokal</small></nav></header>
+<main>
+<div class="intro row"><div><div class="eyebrow">People operations &nbsp; / &nbsp; Simulasi</div><h1>Meja layanan HR</h1><p id="intro">Uji pertanyaan fiktif. Setiap draf perlu ditinjau sebelum digunakan.</p></div><span class="tag" id="engine">Memuat…</span></div>
+<div class="grid">
+<section><div class="row"><h2>Pertanyaan karyawan</h2><small class="muted">01 / INPUT</small></div>
+<div id="choices" class="options"></div>
+<label for="question" id="hint">Gunakan contoh fiktif tanpa informasi pribadi.</label>
+<textarea id="question" rows="3" minlength="5" maxlength="400"></textarea>
+<button type="button" class="primary" id="send">Proses pertanyaan &nbsp; →</button>
+<p role="status" id="status"></p>
+</section>
+<section class="panel" aria-live="polite"><div class="row"><h2>Hasil pemilahan</h2><span id="badge" class="tag">Menunggu</span></div>
+<div id="answer"><strong id="title">Belum ada hasil</strong><p id="reply">Pilih contoh, lalu proses pertanyaan untuk melihat keputusan dan sumber jawaban.</p></div>
+<div class="path"><b>Alasan</b><span id="reason">—</span></div>
+<div class="path"><b>Model</b><span id="model">—</span></div>
+<div class="path"><b>Panduan</b><span id="source">—</span></div>
+<div class="path"><b>Skor kosinus</b><span id="hits">—</span></div>
+<details id="evidence" hidden><summary>Lihat kutipan sumber</summary><p id="passage"></p></details>
+<button id="approve" class="primary" hidden>Setujui draf untuk /status Telegram</button>
+<button id="mark" hidden>Tandai sudah ditinjau</button>
+</section></div>
+<section id="preview" hidden>
+<div class="row"><h2>Simulasi Telegram</h2><small class="muted">Pratinjau · Tidak mengirim pesan</small></div>
+<div class="chat"><p><b>Karyawan</b><span id="ask"></span></p><p><b>PeopleFlow</b><span id="tg"></span></p></div>
+<button id="showreply">Simulasikan persetujuan HR dan /status</button>
+</section>
+<section id="log"><div class="row"><h2 id="logTitle">Riwayat tiket</h2><button id="refresh">Muat ulang antrean</button><small id="count" class="muted"></small></div><div id="rows"></div></section>
+</main><footer><span>PeopleFlow &nbsp;·&nbsp; Farhan Rizki Ridlabillah</span><span>Kebijakan fiktif · Draf Telegram memerlukan persetujuan.</span></footer>
+<script>
+const replay = null;
+const byId = id => document.getElementById(id);
+const set = (id,text) => {byId(id).textContent=text};
+const reasons = {
+  sensitive:"Informasi sensitif terdeteksi",instruction:"Instruksi mencurigakan",
+  individual:"Membutuhkan data atau keputusan personal",unknown:"Tidak ada panduan yang cocok",
+  ambiguous:"Topik ganda atau kecocokan meragukan",model_error:"API gagal atau format respons salah",
+  unsupported:"Kutipan tidak sesuai dengan sumber",abstained:"Model memilih untuk tidak menjawab",
+  retrieval_only:"Pencarian vektor tanpa generasi",grounded:"Kutipan dari model cocok dengan panduan"
+};
+let cases, current, pending, busy=false;
+async function api(path, body){
+ const response = await fetch('/'+path,body?{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(body)}:{});
+ if(!response.ok) throw Error('Gagal memproses permintaan ('+response.status+'). Periksa koneksi dan konfigurasi demo.');
+ return response.json();
+}
+function show(r){
+ current=r;
+ const draft=r?.queue==='draft';
+ set('badge',!r?'Menunggu':draft?'Draf siap':'Perlu HR');
+ for(const id of ['badge','answer']) byId(id).classList.toggle('review',!!r&&!draft);
+ set('title',!r?'Belum ada hasil':draft?r.topic:'Teruskan ke petugas HR');
+ set('reply',!r?'Proses pertanyaan untuk melihat keputusan dan sumber jawaban.':r.draft||'Draf tidak dibuat. Petugas HR perlu memeriksa pertanyaan ini secara langsung.');
+ set('reason',r?reasons[r.reason]:'—');
+ set('model',r?(r.model==='offline'?'Pencarian saja · tanpa LLM':r.model||'Tidak dipanggil'):'—');
+ set('source',r?.source?r.source+' · '+r.topic:'—');
+ set('hits',r?.hits?.length?r.hits.map(h=>h.id+' '+h.score.toFixed(3)).join(' · '):'Tidak dijalankan');
+ byId('evidence').hidden=!r?.passage;byId('evidence').open=false;set('passage',r?.passage||'');
+ byId('approve').hidden=!!replay||!draft||!r?.request_id.startsWith('TG-')||r.approved;
+ byId('preview').hidden=!replay||!r;
+ if(replay&&r){
+  set('ask','/tanya '+r.question);
+  set('tg',draft?'Draf menunggu persetujuan HR. Gunakan /status untuk mengecek.':'Masuk antrean HR. Gunakan /status untuk mengecek.');
+  byId('showreply').hidden=!draft;
+ }
+ byId('mark').hidden=!!replay||!r||r.reviewed;
+ set('status',r?.approved?'Draf disetujui. Ketik /status di bot.':r?.reviewed?'Tiket sudah ditinjau.':replay&&r?'Durasi tercatat '+r.elapsed_ms.toLocaleString('id-ID')+' ms':'');
+}
+function choose(i,record){
+ if(busy)return;
+ [...byId('choices').children].forEach((b,n)=>b.setAttribute('aria-pressed',n===i));
+ byId('question').value=record?.question??cases[i]?.[1]??'';
+ pending=null;show(record||replay?.cases[i]);
+}
+async function list(){
+ const rows=replay?.cases||await api('history');
+ const n=rows.filter(r=>r.queue==='draft').length;
+ set('count',n+' draf · '+(rows.length-n)+' perlu HR');
+ byId('rows').replaceChildren();
+ if(!rows.length)set('rows','Belum ada tiket yang diproses.');
+ rows.forEach((r,i)=>{
+  const b=document.createElement('button');b.className='entry';
+  const draft=r.queue==='draft';
+  for(const [tag,value,style] of [['code',replay?r.label:(r.request_id.startsWith('TG-')?'TG · ':'Web · ')+r.request_id.slice(-6),''],['span',r.question,''],['span',draft?'Draf siap':'Perlu HR',draft?'tag':'tag review'],['time',replay?r.elapsed_ms+' ms':r.approved?'Disetujui':r.reviewed?'Ditinjau':'Menunggu','']]){
+   const el=document.createElement(tag);el.textContent=value;el.className=style;b.append(el);
+  }
+  b.onclick=()=>{choose(cases.findIndex(c=>c[1]===r.question),r);byId('question').scrollIntoView({block:'center'})};
+  byId('rows').append(b)
+ })
+}
+function lock(on){
+ busy=on;byId('question').readOnly=on||!!replay;
+ document.querySelectorAll('button').forEach(b=>b.disabled=on)
+}
+byId('question').oninput=()=>{
+ pending=null;show(null);for(const b of byId('choices').children)b.setAttribute('aria-pressed',false)
+};
+byId('send').onclick=async()=>{
+ const question=byId('question').value.trim();
+ if(question.length<5)return set('status','Masukkan sedikitnya lima karakter.');
+ pending??={request_id:'PF-'+crypto.randomUUID().slice(0,13),question};
+ lock(true);show(null);set('status','Memeriksa pertanyaan…');
+ try{show(await api('demo',pending));pending=null;await list()}
+ catch(e){set('status',e.message)}finally{lock(false)}
+};
+byId('mark').onclick=async()=>{
+ lock(true);
+ try{await api('reviewed',{request_id:current.request_id});show({...current,reviewed:true});await list()}
+ catch(e){set('status',e.message)}finally{lock(false)}
+};
+byId('approve').onclick=async()=>{
+ if(!confirm('Izinkan bot menampilkan draf ini kepada pemilik tiket saat /status diminta?'))return;
+ lock(true);
+ try{const item=await api('approve',{request_id:current.request_id});show({...current,...item});await list()}
+ catch(e){set('status',e.message)}finally{lock(false)}
+};
+byId('refresh').onclick=()=>list().catch(e=>set('status',e.message));
+byId('showreply').onclick=()=>{
+ if(!replay||!current?.draft)return;
+ set('ask','/status');set('tg','Disetujui HR · '+current.source+' · '+current.draft);byId('showreply').hidden=true
+};
+async function init(){
+ const config=replay?.settings||await api('settings');
+ cases=replay?replay.cases.map(c=>[c.label,c.question]):await api('examples');
+ if(replay){
+  byId('refresh').hidden=true;set('mode','Rekaman uji · Tanpa koneksi');set('logTitle','Hasil pengujian');
+  set('intro','Pilih skenario untuk melihat hasil yang terekam saat pengujian lokal.');
+  set('hint','Pertanyaan simulasi · hanya baca');byId('question').readOnly=true;byId('send').hidden=true
+ }
+ set('engine',config.engine+' / FastAPI / E5 / '+(config.model==='offline'?'Vektor':config.model));
+ cases.forEach(([label],i)=>{const b=document.createElement('button');b.textContent=label;b.onclick=()=>choose(i);byId('choices').append(b)});
+ choose(0);await list()
+}
+init().catch(e=>set('status',e.message));
+</script></html>

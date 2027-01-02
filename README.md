@@ -13,10 +13,11 @@ Saya mengerjakan otomasi media, pengembangan aplikasi, administrasi VPS Linux, d
 | Operasi VPS Ubuntu · 04 | Prediksi pembelian paket liburan · 08 |
 | Ekstensi Browser & Otomasi Interaktif · 05 | Eksperimen prakiraan harga BBRI · 09 |
 
-## Enam demo teknologi
+## Tujuh demo teknologi
 
 | Proyek | Yang bisa dicoba | Teknologi |
 |---|---|---|
+| [PeopleFlow · Layanan HR](peopleflow/) | Coba pencarian kebijakan dengan dua parafrasa, periksa kutipan sumber dan simulasikan persetujuan draf Telegram. [Ringkasan proyek](peopleflow/PeopleFlow-RAG-Telegram.pdf) | FastAPI, n8n, RAG, Qwen, sqlite-vec, Telegram |
 | [Sinkronisasi audio dan subtitle](https://github.com/frzkstudio/media-caption-pipeline) | Buat video dengan dua nada dan periksa apakah subtitle kedua mengikuti jeda 250 milidetik. | Python, FFmpeg, SRT |
 | [Linux VPS Automation](https://github.com/frzkstudio/linux-vps-automation) | Simulasikan disk hampir penuh dan uji pemulihan status peringatan setelah proses dimulai ulang. Tersedia delapan pengujian otomatis. | Python, Ubuntu, systemd |
 | [Arc LP Preview](https://github.com/frzkstudio/arc-lp-preview) | Bandingkan jumlah dua aset saat harga berada di bawah, di dalam, dan di atas rentang. | TypeScript, BigInt |
@@ -24,7 +25,7 @@ Saya mengerjakan otomasi media, pengembangan aplikasi, administrasi VPS Linux, d
 | [Pemantauan JSON-RPC](https://github.com/frzkstudio/cross-chain-rpc-monitor) | Simulasikan respons HTTP 429 dan amati cara klien menggabungkan permintaan ganda serta memakai cache. | Node.js, TypeScript |
 | [Playwright Checkout Lab](https://github.com/frzkstudio/playwright-checkout-lab) | Jalankan lima skenario uji reservasi tiket lokal, termasuk promo kedaluwarsa dan dua sesi yang mencoba membeli tiket terakhir. | Playwright, Node.js |
 
-Saya mengadaptasi modul dari proyek yang saya kembangkan dengan bantuan AI. Keenam demo menggunakan data contoh dan bisa dijalankan tanpa akun layanan. Setiap repositori memuat kode dan panduan penggunaan.
+Saya mengadaptasi modul dari proyek yang saya kembangkan dengan bantuan AI. Ketujuh demo menggunakan data contoh dan bisa dicoba secara lokal. Koneksi Telegram di PeopleFlow bersifat opsional dan memerlukan bot sendiri. Setiap proyek memuat kode dan panduan penggunaan.
 
 ## Analisis data dan machine learning
 

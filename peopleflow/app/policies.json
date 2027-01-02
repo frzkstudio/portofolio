@@ -1,0 +1,63 @@
+[
+  {
+    "id": "LV-01",
+    "topic": "Cuti tahunan",
+    "terms": [
+      "cuti",
+      "annual leave",
+      "liburan"
+    ],
+    "text": "Untuk mengajukan cuti tahunan, buka People Portal, pilih Cuti, isi rentang tanggal, lalu kirim ke atasan. Pantau status persetujuan di menu Riwayat."
+  },
+  {
+    "id": "EX-02",
+    "topic": "Reimburse perjalanan",
+    "terms": [
+      "reimburse",
+      "reimbursement",
+      "klaim",
+      "transportasi",
+      "perjalanan dinas"
+    ],
+    "text": "Untuk klaim perjalanan dinas, buka menu Pengeluaran di People Portal. Lampirkan bukti pembayaran dan pilih kategori Perjalanan Dinas."
+  },
+  {
+    "id": "ON-03",
+    "topic": "Onboarding",
+    "terms": [
+      "onboarding",
+      "orientasi",
+      "hari pertama",
+      "karyawan baru"
+    ],
+    "text": "Pada hari pertama, buka undangan orientasi di email kantor. Gunakan tautan di undangan untuk melihat jadwal dan daftar tugas onboarding."
+  },
+  {
+    "id": "IT-04",
+    "topic": "Laptop kerja",
+    "terms": [
+      "laptop",
+      "komputer"
+    ],
+    "text": "Untuk melaporkan kerusakan laptop, buka Helpdesk TI dan pilih Perangkat Kerja. Tuliskan gejala kerusakan dan nomor inventaris."
+  },
+  {
+    "id": "TR-05",
+    "topic": "Pelatihan internal",
+    "terms": [
+      "pelatihan",
+      "kursus"
+    ],
+    "text": "Untuk mendaftar pelatihan internal, buka Katalog Belajar dan pilih sesi yang tersedia. Klik Daftar untuk menerima undangan kelas."
+  },
+  {
+    "id": "WF-06",
+    "topic": "Kerja jarak jauh",
+    "terms": [
+      "wfh",
+      "jarak jauh",
+      "dari rumah"
+    ],
+    "text": "Untuk mengajukan kerja dari rumah, buka menu Kehadiran dan pilih Kerja Jarak Jauh. Masukkan tanggal dan kirim permintaan ke atasan."
+  }
+]
